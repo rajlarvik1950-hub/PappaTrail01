@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="en" xml:lang="en" xmlns="http://www.w3.org/1999/xhtml">
+<head>
+<meta http-equiv="Content-Type" content="text/html; charset=UTF-8" />
+<meta charset="UTF-8" />
+<title></title>
+
+<style type="text/css">
+.Normal {
+margin:1.0pt;
+margin-top:1.0pt;
+margin-bottom:1.0pt;
+margin-left:0.0pt;
+margin-right:0.0pt;
+text-indent:0.0pt;
+font-family:"Times New Roman";
+font-size:10.0pt;
+color:Black;
+font-weight:normal;
+border:none;
+}
+h1 {
+margin:1.0pt;
+margin-top:12.0pt;
+margin-bottom:3.0pt;
+margin-left:0.0pt;
+margin-right:0.0pt;
+text-indent:0.0pt;
+font-family:"Arial";
+font-size:18.0pt;
+color:Black;
+font-weight:bold;
+border:none;
+}
+h2 {
+margin:1.0pt;
+margin-top:12.0pt;
+margin-bottom:3.0pt;
+margin-left:0.0pt;
+margin-right:0.0pt;
+text-indent:0.0pt;
+font-family:"Arial";
+font-size:16.0pt;
+color:Black;
+font-weight:bold;
+border:none;
+}
+h3 {
+margin:1.0pt;
+margin-top:12.0pt;
+margin-bottom:3.0pt;
+margin-left:0.0pt;
+margin-right:0.0pt;
+text-indent:0.0pt;
+font-family:"Arial";
+font-size:14.0pt;
+color:Black;
+font-weight:bold;
+border:none;
+}
+
+
+</style>
+</head>
+<body>
+<p class="Normal">function searchFlights() {</p>
+<p class="Normal">&#160; const from = document.getElementById(&quot;from&quot;).value;</p>
+<p class="Normal">&#160; const to = document.getElementById(&quot;to&quot;).value;</p>
+<p class="Normal">&#160; const date = document.getElementById(&quot;date&quot;).value;</p>
+<p class="Normal">&#160;</p>
+<p class="Normal">&#160; if (!from || !to || !date) {</p>
+<p class="Normal">&#160;   alert(&quot;Please fill all fields&quot;);</p>
+<p class="Normal">&#160;   return;</p>
+<p class="Normal">&#160; }</p>
+<p class="Normal">&#160;</p>
+<p class="Normal">&#160; // Mock API response (replace with real API later)</p>
+<p class="Normal">&#160; const mockFlights = [</p>
+<p class="Normal">&#160;   {</p>
+<p class="Normal">&#160;     airline: &quot;Emirates&quot;,</p>
+<p class="Normal">&#160;     price: 620,</p>
+<p class="Normal">&#160;     duration: &quot;10h 45m&quot;,</p>
+<p class="Normal">&#160;     stops: &quot;1 stop (DXB)&quot;</p>
+<p class="Normal">&#160;   },</p>
+<p class="Normal">&#160;   {</p>
+<p class="Normal">&#160;     airline: &quot;Qatar Airways&quot;,</p>
+<p class="Normal">&#160;     price: 590,</p>
+<p class="Normal">&#160;     duration: &quot;11h 10m&quot;,</p>
+<p class="Normal">&#160;     stops: &quot;1 stop (DOH)&quot;</p>
+<p class="Normal">&#160;   },</p>
+<p class="Normal">&#160;   {</p>
+<p class="Normal">&#160;     airline: &quot;Lufthansa&quot;,</p>
+<p class="Normal">&#160;     price: 710,</p>
+<p class="Normal">&#160;     duration: &quot;12h 30m&quot;,</p>
+<p class="Normal">&#160;     stops: &quot;1 stop (FRA)&quot;</p>
+<p class="Normal">&#160;   }</p>
+<p class="Normal">&#160; ];</p>
+<p class="Normal">&#160;</p>
+<p class="Normal">&#160; displayResults(mockFlights);</p>
+<p class="Normal">}</p>
+<p class="Normal">&#160;</p>
+<p class="Normal">function displayResults(flights) {</p>
+<p class="Normal">&#160; const resultsDiv = document.getElementById(&quot;results&quot;);</p>
+<p class="Normal">&#160; resultsDiv.innerHTML = &quot;&quot;;</p>
+<p class="Normal">&#160;</p>
+<p class="Normal">&#160; flights.forEach(f =&gt; {</p>
+<p class="Normal">&#160;   const card = document.createElement(&quot;div&quot;);</p>
+<p class="Normal">&#160;   card.className = &quot;flight-card&quot;;</p>
+<p class="Normal">&#160;</p>
+<p class="Normal">&#160;   card.innerHTML = `</p>
+<p class="Normal">&#160;     &lt;h3&gt;${f.airline}&lt;/h3&gt;</p>
+<p class="Normal">&#160;     &lt;p&gt;&lt;strong&gt;Price:&lt;/strong&gt; $${f.price}&lt;/p&gt;</p>
+<p class="Normal">&#160;     &lt;p&gt;&lt;strong&gt;Duration:&lt;/strong&gt; ${f.duration}&lt;/p&gt;</p>
+<p class="Normal">&#160;     &lt;p&gt;&lt;strong&gt;Stops:&lt;/strong&gt; ${f.stops}&lt;/p&gt;</p>
+<p class="Normal">&#160;   `;</p>
+<p class="Normal">&#160;</p>
+<p class="Normal">&#160;   resultsDiv.appendChild(card);</p>
+<p class="Normal">&#160; });</p>
+<p class="Normal">}</p>
+<p class="Normal">&#160;</p>
+</body>
+</html>
